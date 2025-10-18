@@ -1,0 +1,68 @@
+/* Admin Styles für Kursverwaltung */
+
+.kv-form-section {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.kv-form-section h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.kv-list-section {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.kv-list-section h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.kv-form .form-table th {
+    padding: 15px 10px 15px 0;
+    width: 120px;
+}
+
+.kv-form .form-table td {
+    padding: 15px 0;
+}
+
+.kv-form input[type="text"],
+.kv-form input[type="url"],
+.kv-form input[type="date"],
+.kv-form input[type="time"] {
+    padding: 8px;
+}
+
+.kv-vergangen {
+    opacity: 0.6;
+    background-color: #f9f9f9;
+}
+
+.kv-delete-form {
+    margin-left: 5px;
+}
+
+.button-link-delete {
+    color: #b32d2e;
+}
+
+.button-link-delete:hover {
+    color: #dc3232;
+    border-color: #dc3232;
+}
+
+.wp-list-table td,
+.wp-list-table th {
+    vertical-align: middle;
+}
